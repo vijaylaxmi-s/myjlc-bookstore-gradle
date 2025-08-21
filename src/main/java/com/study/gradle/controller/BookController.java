@@ -2,14 +2,14 @@ package com.study.gradle.controller;
 
 import java.util.List;
 
+import com.study.gradle.entity.Book;
+import com.study.gradle.service.BookService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.SessionAttributes;
 
-import com.jlcindia.springboot.entity.Book;
-import com.jlcindia.springboot.service.BookService;
 
 @Controller
 @SessionAttributes("MyBooksList")

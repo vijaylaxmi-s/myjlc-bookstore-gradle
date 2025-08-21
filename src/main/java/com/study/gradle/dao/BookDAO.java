@@ -1,8 +1,9 @@
 package com.study.gradle.dao;
 
+import com.study.gradle.entity.Book;
 import org.springframework.data.jpa.repository.JpaRepository;
 
-import com.jlcindia.springboot.entity.Book;
+
 
 public interface BookDAO extends JpaRepository<Book, Integer>{
 

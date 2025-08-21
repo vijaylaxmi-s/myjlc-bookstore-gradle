@@ -1,9 +1,9 @@
 package com.study.gradle.service;
 
+
+import com.study.gradle.entity.Book;
+
 import java.util.List;
-
-
-import com.jlcindia.springboot.entity.Book;
 
 public interface BookService {
 	public List<Book> getAllBooks();

@@ -1,12 +1,12 @@
 package com.study.gradle.service;
 
-import java.util.List;
-
+import com.study.gradle.dao.BookDAO;
+import com.study.gradle.entity.Book;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import com.jlcindia.springboot.dao.BookDAO;
-import com.jlcindia.springboot.entity.Book;
+import java.util.List;
+
 
 @Service
 public class BookServiceImpl  implements BookService{
